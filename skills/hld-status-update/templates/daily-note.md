@@ -23,6 +23,14 @@ Week: {{Sunday start date}} to {{Thursday end date}} | Update time: 5:00 PM IST
 | Use case | Waiting on (function) | Since | Next nudge |
 |---|---|---|---|
 
+## Use case updates (MS Planner format)
+| Use case | Date | Detailed progress update | Pending items / dependencies | Next action (function, date) |
+|---|---|---|---|---|
+
+## SLA watch
+| Use case | Request type | Priority | Step 3 start | SLA due | Status |
+|---|---|---|---|---|---|
+
 ## Today's notes
 - {{free-form, anonymised}}
 

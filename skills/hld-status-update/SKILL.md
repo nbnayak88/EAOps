@@ -39,6 +39,8 @@ The user supplies status by any of: a screenshot of the work-item query, a paste
    - Blocked or waiting items, with what they wait on (role or function, never a person)
    - Today's actions and tomorrow's priorities
    - Free-form notes the user dictates
+   - Use case updates in the MS Planner format (Date > Detailed progress > Pending / dependencies > Next action); never "In progress", "Awaiting feedback" or similar on their own
+   - SLA watch using `docs/operating-model.md`; if the request type or step 3 start date is unknown, write `TO UPDATE` and do not compute a due date
 5. **Thursday only**: write the weekly rollup from `templates/weekly-rollup.md` (counts by stage, items that moved, items stuck 2+ updates, next-week focus).
 6. **Commit and push** to `main` with message `HLD status: YYYY-MM-DD` (weekly: `HLD weekly: YYYY-Www`).
 7. **Self-check before push**: grep the changed files for any person or client name; if one appears, fix it first.
