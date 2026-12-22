@@ -40,7 +40,8 @@ The user supplies status by any of: a screenshot of the work-item query, a paste
    - Today's actions and tomorrow's priorities
    - Free-form notes the user dictates
    - Use case updates in the MS Planner format (Date > Detailed progress > Pending / dependencies > Next action); never "In progress", "Awaiting feedback" or similar on their own
-   - SLA watch using `docs/operating-model.md`; if the request type or step 3 start date is unknown, write `TO UPDATE` and do not compute a due date
+   - SLA watch using `docs/operating-model.md` (internal Planner SLAs: new use case 7 WD, CR 3 WD, GC without solution assessment 3 WD, GC with solution assessment 7 WD); show elapsed working days and, past 7 WD for a new use case or GC with solution assessment, write the update as "Day n | date | ..." (escalated, daily); if the request type or step 3 start date is unknown, write `TO UPDATE` and do not compute a due date
+   - QC gate: record the 15-minute QC call date before any output is shared with Demand; mark non-applicable milestones N/A, never completed
 5. **Thursday only**: write the weekly rollup from `templates/weekly-rollup.md` (counts by stage, items that moved, items stuck 2+ updates, next-week focus).
 6. **Commit and push** to `main` with message `HLD status: YYYY-MM-DD` (weekly: `HLD weekly: YYYY-Www`).
 7. **Self-check before push**: grep the changed files for any person or client name; if one appears, fix it first.

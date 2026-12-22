@@ -28,8 +28,14 @@ Week: {{Sunday start date}} to {{Thursday end date}} | Update time: 5:00 PM IST
 |---|---|---|---|---|
 
 ## SLA watch
-| Use case | Request type | Priority | Step 3 start | SLA due | Status |
-|---|---|---|---|---|---|
+| Use case | Request type | Priority | Step 3 start | Elapsed WD | Internal SLA due | Status |
+|---|---|---|---|---|---|---|
+
+Escalate (daily update, "Day n | date") when a new use case or GC with solution assessment passes 7 WD. See `docs/operating-model.md`.
+
+## QC gate (15-min call before sharing with Demand)
+| Use case | Output finalised | QC call date | Changes agreed |
+|---|---|---|---|
 
 ## Today's notes
 - {{free-form, anonymised}}
